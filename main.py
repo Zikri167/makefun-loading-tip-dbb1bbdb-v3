@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Write one loading-screen tip about surviving everyday adult life."""
+"""Write one loading-screen tip about surviving everyday adult life.
+
+The tip plays on the split every remote worker knows: the clean
+shirt the camera sees, and everything below the desk that it
+never will. One sentence, second person, a little fake-helpful,
+with the turn saved for the last three words.
+"""
 
 import os
 
